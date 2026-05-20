@@ -1,0 +1,37 @@
+
+//UI颜色规范
+// 页面背景
+// 主按钮颜色/主题色
+// 标题文字颜色
+// 辅助文字颜色
+$bg-color: #F7F8FA;         
+$primary-color: #2F6BFF;    
+$text-title: #111111;       
+$text-secondary: #999999;   
+
+// 尺寸规范
+// 卡片圆角
+// 模块间距
+// 页面边距
+// Banner 高度建议
+$card-radius: 16px;         
+$module-gap: 24px;          
+$page-padding: 32rpx;       
+$banner-height: 240rpx;     
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@mixin flex-align {
+  display: flex;
+  align-items: center;
+}
